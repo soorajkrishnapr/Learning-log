@@ -5,3 +5,5 @@
 2) made my plan
 ##### 16/12/2026
 1) setup python, learned git basics, cmd codes, started lecture 1 of cs50 python
+##### 17/12/2026
+1) covered lecture 1 of cs50. Learned about variables, I/O fuctions , fuctions , return value, data types in python. set up cs50 vscode codespace
