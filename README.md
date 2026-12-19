@@ -7,6 +7,7 @@
 1) setup python, learned git basics, cmd codes, started lecture 1 of cs50 python
 ##### 17/12/2026
 1) covered lecture 0 of cs50. Learned about variables, I/O fuctions , fuctions , return value, data types in python. set up cs50 vscode codespace
-
 ##### 18/12/2026
-1) solved and submitted problem set of cs50
+1) solved and submitted problem set 0 cs50 python
+##### 19/12/2026
+1) Finished lecture 1 covering conditional statements like if, elif, else, match. ofcourse the pythonic way too...
