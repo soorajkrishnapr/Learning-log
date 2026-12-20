@@ -11,3 +11,5 @@
 1) solved and submitted problem set 0 cs50 python
 ##### 19/12/2026
 1) Finished lecture 1 covering conditional statements like if, elif, else, match. ofcourse the pythonic way too...
+##### 20/12/2026
+1) solved 4 problems of set 1
