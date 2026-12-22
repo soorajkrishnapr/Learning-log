@@ -15,3 +15,6 @@
 1) solved 4 problems of set 1
 ##### 21/12/2026
 1) solved the remaining problem of set 1, covered lecture 2, learned about while and for loops, lists, dictionaries...
+
+##### 22/12/2026
+1) just revised what I learned so far, covered list and dictionaries methods
