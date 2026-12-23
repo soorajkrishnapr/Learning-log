@@ -18,3 +18,6 @@
 
 ##### 22/12/2026
 1) just revised what I learned so far, covered list and dictionaries methods
+
+##### 23/12/2026
+1) solved 3 problems of problem set 2
