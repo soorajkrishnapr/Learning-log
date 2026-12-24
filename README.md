@@ -21,3 +21,5 @@
 
 ##### 23/12/2026
 1) solved 3 problems of problem set 2
+##### 24/12/2026
+1) Read some articles about AI, ML, DS...for college work.
