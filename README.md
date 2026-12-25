@@ -23,3 +23,6 @@
 1) solved 3 problems of problem set 2
 ##### 24/12/2026
 1) Read some articles about AI, ML, DS...for college work.
+
+##### 25/12/2026
+Come on to day is Christmas....happy Christmas 
