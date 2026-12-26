@@ -25,4 +25,6 @@
 1) Read some articles about AI, ML, DS...for college work.
 
 ##### 25/12/2026
-Come on to day is Christmas....happy Christmas 
+Come on today is Christmas....happy Christmas 
+##### 26/12/2026
+1)learned a little about front-end, back-end, database, infrastructure, API...
