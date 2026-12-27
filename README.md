@@ -28,3 +28,5 @@
 Come on today is Christmas....happy Christmas 
 ##### 26/12/2026
 1)learned a little about front-end, back-end, database, infrastructure, API...
+##### 27/12/2026
+1) Need a planning - see u at 2027 or 31 december 2026 as new year resolution (things r changing fast , i don't know what to do )
