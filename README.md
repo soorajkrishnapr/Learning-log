@@ -31,4 +31,6 @@ Come on today is Christmas....happy Christmas
 ##### 27/12/2026
 1) Need a planning - see u at 2027 or 31 december 2026 as new year resolution (things r changing fast , i don't know what to do )
 ##### 29/12/2026
-The plan is there is no plan. Gonna start tommorow.
+The plan is there is no plan.
+##### 31/12/2026 
+Revised all the things learned so far, what , why , how python works, character set, tokens, key words, identifiers, I/O functions, Data types, string slicing and string methods, operations, conditionals like if, elif, match....for loop , while, range, functions, lists, tuples, dictionaries.... methods of each....how to approach a problem. happy new year in advance :)
